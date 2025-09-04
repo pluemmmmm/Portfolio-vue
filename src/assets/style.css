@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+	font-family: 'Cascadia Code', monospace;
+	background-color: #f3f4f6;
+	color: #111;
+}
